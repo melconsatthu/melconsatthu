@@ -2,7 +2,7 @@
 
 # `melconsatthu`
 
-*software engineering student · building things*
+*SE vo tinh*
 
 `code` · `experiment` · `iterate`
 
@@ -12,7 +12,7 @@
 
 ### `01 / currently`
 
-- studying Software Engineering.
+- studying software engineering.
 - exploring development, automation & creative tooling.
 - building small things, learning along the way.
 

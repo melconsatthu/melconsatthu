@@ -26,7 +26,7 @@
 
 ### `03 / elsewhere`
 
-<div align="center">
+<div align="left">
 
 <a href="https://github.com/bunsbunsbuns"> <img src="https://cdn.simpleicons.org/github/ffffff" width="24" /> </a>
 

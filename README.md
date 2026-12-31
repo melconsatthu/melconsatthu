@@ -1,6 +1,6 @@
  <div align="center">
 
-# `bunsbunsbuns`
+# `melconsatthu`
 
 *software engineering student · building things*
 
@@ -12,13 +12,13 @@
 
 ### `01 / currently`
 
-- Studying Software Engineering.
-- Exploring development, automation & creative tooling.
-- Building small things, learning along the way.
+- studying Software Engineering.
+- exploring development, automation & creative tooling.
+- building small things, learning along the way.
 
 ### `02 / toolbox`
 
-<div align="center">
+<div align="left">
 
 <img src="https://skillicons.dev/icons?i=java,js,ts,python,git,github,vscode&theme=dark" />
 
@@ -26,7 +26,11 @@
 
 ### `03 / elsewhere`
 
-[GitHub](https://github.com/bunsbunsbuns)
+<div align="center">
+
+<a href="https://github.com/bunsbunsbuns"> <img src="https://cdn.simpleicons.org/github/ffffff" width="24" /> </a>
+
+</div>
 
 ---
 

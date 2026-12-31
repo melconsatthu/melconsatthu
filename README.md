@@ -20,7 +20,7 @@
 
 <div align="left">
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,python,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,cpp,git,github,vscode&theme=dark" />
 
 </div>
 
